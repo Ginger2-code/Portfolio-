@@ -156,6 +156,7 @@ window.addEventListener('scroll', scrollUp)
 
 // not work
 // /* ======= SCROLL SECTIONS ACTIVE LINK ======= */
+
 const sections = document.querySelectorAll('section[id]')
 
 // Link the ID of each section (section id="home") to each link (a href="#home")

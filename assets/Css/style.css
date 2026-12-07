@@ -183,7 +183,7 @@ img {
 }
 
 /* Hide the custom cursor */
-.hide-cursor{
+.hide-cursor {
   width: 0;
   height: 0;
 }
@@ -1409,8 +1409,8 @@ img {
 }
 
 /* Custom cursor is hidden for mobile devices */
-@media (pointer: coarse){
-  .cursor{
+@media (pointer: coarse) {
+  .cursor {
     display: none;
   }
 }
